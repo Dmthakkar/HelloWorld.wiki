@@ -1,2 +1,2 @@
 This is Page2
-Headers[Linktext](Home)
+Headers[LinkForHome](Home)
